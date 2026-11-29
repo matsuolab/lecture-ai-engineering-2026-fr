@@ -14,6 +14,7 @@ Les exercices sont conçus pour être réalisés **avec un navigateur uniquement
 | GitHub Copilot (Free suffit) | Complétion de code et chat | Free impose un plafond mensuel pour les complétions et le chat |
 | Gemini API (offre gratuite de Google AI Studio) | Appeler le LLM. Créez une clé avec un compte Google **personnel** et transmettez-la via le secret Codespaces `GEMINI_API_KEY` | L’offre gratuite impose des limites par minute et par jour (voir « Hypothèses et contraintes ») |
 | Google Colab (GPU T4, offre gratuite) | Uniquement pour l’entraînement LoRA de Lecture 02 | La durée d’utilisation du GPU est limitée. Supprimez l’environnement d’exécution à la fin |
+| Compte AWS attribué par le cours | Déploiement du cours 07. Connectez-vous avec `aws sso login` | Les ressources sont facturées. Nettoyez-les après l’exercice et le devoir |
 
 Pour travailler sur votre PC, installez Python 3.12 et [uv](https://docs.astral.sh/uv/), exécutez `uv sync --frozen`, puis définissez la variable d’environnement `GEMINI_API_KEY`.
 
@@ -58,10 +59,14 @@ uv run python -m scripts.build_rag_index
 
 Pour recréer cette base expérimentale, ajoutez `--rebuild` à la commande de création. Pour revenir à la base fournie, exécutez `unset AIE_RAG_DB`. Les modes Tree (`--tree`) et contexte complet (`--full-context`) n’ont pas besoin de base de recherche.
 
+## Cours 07 — Déployer un chat sur AWS
+
+Consultez [l’exercice et le devoir](lectures/07/problem.md) et [le modèle de rendu](lectures/07/answer.md). Déployez [simplechat](simplechat/) (Bedrock) avec Terraform. Après la synchronisation, reconstruisez le conteneur Codespaces pour installer Terraform et AWS CLI. Le [README de l’application](simplechat/README.md) récapitule les commandes.
+
 ## Structure
 
 ```
-.devcontainer/   Définition de l’environnement Codespaces (Python 3.12, uv, Node.js ; uv sync --frozen au démarrage)
+.devcontainer/   Définition de l’environnement Codespaces (Python 3.12, uv, Node.js, Terraform, AWS CLI ; uv sync --frozen au démarrage)
 .github/workflows/test.yml  Tests à chaque PR (à activer dans l’onglet Actions du fork)
 app/
   config.py      Lecture du nom du modèle et de la clé API
@@ -88,6 +93,7 @@ notebooks/       Lecture 02 : notebook LoRA à exécuter dans Google Colab (lora
 scripts/
   build_rag_index.py Lecture 05 : créer les embeddings des documents et la base de recherche
   make_sft_dataset.py Lecture 02 : préparer les données d’entraînement
+simplechat/      Chat déployé sur AWS au cours 07
 tests/           Tests (sans clé API)
 pyproject.toml / uv.lock  Dépendances et versions verrouillées
 ```
@@ -98,7 +104,7 @@ pyproject.toml / uv.lock  Dépendances et versions verrouillées
 2. Réalisez les exercices et le devoir, puis remplissez `lectures/NN/answer.md`
 3. Faites un push et créez une PR de la branche de travail vers `main`, **dans votre propre fork**
 
-Chaque devoir propose trois niveaux : « bases », « mise en œuvre » et « approfondissement ». Il suffit d’en réaliser un.
+Chaque devoir propose trois niveaux : « bases », « mise en œuvre » et « approfondissement ». Il suffit d’en réaliser un. Pour le cours 07, suivez dans l’ordre Bases, Mise en œuvre, Approfondissement 1 et 2, puis rendez ce que vous avez terminé.
 
 ## Hypothèses et contraintes
 
