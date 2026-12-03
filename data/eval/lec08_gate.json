@@ -1,0 +1,10 @@
+{
+  "eval_set": "data/eval/lec08_regression.jsonl",
+  "eval_set_version": "v1",
+  "checks": {
+    "citation": "La réponse cite un cours et une page.",
+    "searched": "L’agent appelle search_materials.",
+    "no_search_error": "search_materials ne renvoie aucune erreur.",
+    "expected_lecture": "Une référence indique le cours attendu."
+  }
+}

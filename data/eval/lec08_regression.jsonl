@@ -1,0 +1,3 @@
+{"id": "lec01-5steps", "question": "Quelles sont les cinq étapes de l’ingénierie de l’IA présentées dans le cours 01 ?", "expect_lecture": 1}
+{"id": "lec02-lora", "question": "D’après le cours 02, quels paramètres LoRA gèle-t-il et lesquels entraîne-t-il ?", "expect_lecture": 2}
+{"id": "lec03-loop", "question": "Comment le cours 03 décrit-il la boucle d’un agent ?", "expect_lecture": 3}
