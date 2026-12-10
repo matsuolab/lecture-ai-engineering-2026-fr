@@ -1,17 +1,17 @@
 variable "aws_region" {
-  description = "デプロイ先の AWS Région"
+  description = "Région AWS du déploiement"
   type        = string
   default     = "us-east-1"
 }
 
 variable "allowed_account_ids" {
-  description = "適用を許可する Compte AWS ID のリスト。null の場合は制限しない"
+  description = "ID des comptes AWS autorisés pour ce déploiement. null désactive la restriction."
   type        = list(string)
   default     = null
 }
 
 variable "allowed_emails" {
-  description = "ログインできるユーザーのメールアドレスのリスト。ここにないアドレスではサインアップもログインもできない"
+  description = "Adresses autorisées à se connecter. Les autres adresses ne permettent ni l’inscription ni la connexion."
   type        = list(string)
 
   validation {
@@ -36,7 +36,7 @@ variable "allowed_emails" {
 }
 
 variable "project_name" {
-  description = "リソース名の接頭辞とタグに使うプロジェクト名（英小文字・数字・ハイフン）"
+  description = "Nom de projet pour les préfixes de ressources et les étiquettes (minuscules ASCII, chiffres et tirets)"
   type        = string
   default     = "simplechat"
 
@@ -47,27 +47,27 @@ variable "project_name" {
 }
 
 variable "model_id" {
-  description = "Lambda から呼び出す Bedrock のモデル ID（推論プロファイル ID）"
+  description = "ID du modèle Bedrock invoqué par Lambda (ID du profil d’inférence)"
   type        = string
   default     = "us.amazon.nova-lite-v1:0"
 }
 
-# 第 7 回の授業のための一時的な仕組み。最終課題などでは利用不可。
-# 共有のロールは宿題提出期限のあとに消える。
+# Dispositif temporaire pour le cours 07. Ne l’utilisez pas pour le projet final.
+# Le rôle partagé est supprimé après la date limite du devoir.
 variable "shared_bedrock_role_arn" {
-  description = "このアカウントで Bedrock がまだ使えないときに Lambda が使う、共有の Bedrock のロール（空にすると使わない）"
+  description = "Rôle Bedrock partagé utilisé par Lambda si Bedrock est indisponible sur ce compte (laisser vide pour le désactiver)"
   type        = string
   default     = "arn:aws:iam::801829805030:role/simplechat-shared-bedrock"
 }
 
 variable "lambda_timeout_seconds" {
-  description = "チャット用 Lambda のタイムアウト（秒）"
+  description = "Délai maximal de la Lambda de chat en secondes"
   type        = number
   default     = 30
 }
 
 variable "log_retention_days" {
-  description = "Lambda のログ（CloudWatch Logs）の保持日数"
+  description = "Durée de conservation des journaux Lambda dans CloudWatch Logs, en jours"
   type        = number
   default     = 7
 }

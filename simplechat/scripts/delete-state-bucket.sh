@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # ------------------------------------------------------------
-# Terraform の state を保存した S3 バケットを削除する（演習の最後の片付け）。
+# Supprimer le compartiment S3 utilisé pour l’état Terraform à la fin de l’exercice.
 #
-# 使い方（リポジトリのルートで実行）:
+# Utilisation (à la racine du dépôt) :
 #   ./scripts/delete-state-bucket.sh
 #
-# - 先に terraform destroy を済ませておくこと。
-#   state に管理中のリソースが残っている場合は、削除せずに終了する。
-# - バケット内のすべての版（バージョン）を削除するため、元に戻せない。
+# - Exécutez d’abord terraform destroy.
+#   Le script se termine sans rien supprimer si l’état contient encore des ressources.
+# - Toutes les versions du compartiment sont supprimées définitivement.
 # ------------------------------------------------------------
 set -euo pipefail
 
@@ -27,7 +27,7 @@ if ! aws s3api head-bucket --bucket "${BUCKET}" --expected-bucket-owner "${ACCOU
   exit 0
 fi
 
-# state に管理中のリソースが残っていないか確認する
+# Vérifier si l’état contient encore des ressources.
 if [ -z "${SKIP_STATE_CHECK:-}" ]; then
   REMAINING="$(terraform -chdir="${TF_DIR}" state list 2>/dev/null || echo "__ERROR__")"
   if [ "${REMAINING}" = "__ERROR__" ]; then
@@ -49,7 +49,7 @@ if [ "${ANSWER}" != "${BUCKET}" ]; then
   exit 1
 fi
 
-# すべての版と削除マーカーを消してから、バケットを削除する
+# Supprimer toutes les versions et les marqueurs de suppression, puis le compartiment.
 for KIND in Versions DeleteMarkers; do
   while :; do
     COUNT="$(aws s3api list-object-versions --bucket "${BUCKET}" --max-items 500 \

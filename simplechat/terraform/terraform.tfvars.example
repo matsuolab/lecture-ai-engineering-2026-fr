@@ -1,22 +1,22 @@
-# このファイルを terraform.tfvars にコピーして値を変更する:
+# Copiez ce fichier dans terraform.tfvars et renseignez vos valeurs.
 #   cp terraform.tfvars.example terraform.tfvars
-# terraform.tfvars は自動で読み込まれる（.gitignore で Git 管理から除外済み）。
+# Terraform charge terraform.tfvars automatiquement. Git ignore ce fichier.
 
-# デプロイ先のリージョン
+# Région de déploiement
 aws_region = "us-east-1"
 
-# 想定外のアカウントへ適用しないよう、自分の AWS アカウント ID を指定する（推奨）
-# 確認方法: aws sts get-caller-identity --query Account --output text
+# Indiquez l’ID de votre compte AWS pour éviter un déploiement sur un autre compte (recommandé).
+# Vérifiez avec : aws sts get-caller-identity --query Account --output text
 # allowed_account_ids = ["123456789012"]
 
-# ログインできるユーザーのメールアドレス（必須）。自分のメールアドレスに書き換える
-# apply すると、このアドレスに仮パスワードを書いた招待メールが届く。
-# ここにないアドレスでは、サインアップもログインもできない
+# Adresses de connexion (obligatoires). Remplacez l’exemple par votre adresse.
+# À l’application du plan, Cognito envoie à cette adresse une invitation avec un mot de passe temporaire.
+# Les adresses absentes de la liste ne permettent ni l’inscription ni la connexion.
 allowed_emails = ["you@example.com"]
 
-# リソース名の接頭辞（同じアカウントに複数デプロイする場合は変える）
+# Préfixe des noms de ressources. Utilisez un autre préfixe pour un second déploiement sur le même compte.
 project_name = "simplechat"
 
-# 呼び出す Bedrock のモデル
+# Modèle Bedrock à invoquer
 model_id = "us.amazon.nova-lite-v1:0"
 # model_id = "us.amazon.nova-micro-v1:0"

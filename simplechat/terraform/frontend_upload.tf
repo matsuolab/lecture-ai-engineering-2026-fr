@@ -1,15 +1,15 @@
 # ------------------------------------------------------------
-# 画面ファイルのアップロード
-#   事前に frontend/ で `npm run build` を実行し、frontend/build を作っておく。
+# Téléverser les fichiers de l’interface.
+#   Exécutez d’abord npm run build dans frontend/ pour générer frontend/build.
 # ------------------------------------------------------------
 locals {
   frontend_build_dir = "${path.module}/../frontend/build"
   index_html_path    = "${local.frontend_build_dir}/index.html"
 
-  # index.html と config.js は個別に扱うため、それ以外のビルド成果物を列挙する
+  # Lister les fichiers compilés, sauf index.html et config.js, traités séparément.
   frontend_files = setsubtract(fileset(local.frontend_build_dir, "**"), ["index.html", "config.js"])
 
-  # 拡張子から Content-Type を決める
+  # Déterminer Content-Type à partir de l’extension.
   content_types = {
     html  = "text/html"
     js    = "application/javascript"
@@ -29,7 +29,7 @@ locals {
   }
 }
 
-# ビルド成果物（JS・CSS など）。ファイル名にハッシュが付くので通常どおりキャッシュさせる
+# Mettre normalement en cache les fichiers JS et CSS compilés, leurs noms comportant une empreinte.
 resource "aws_s3_object" "frontend" {
   for_each = local.frontend_files
 
@@ -40,12 +40,12 @@ resource "aws_s3_object" "frontend" {
   content_type = lookup(local.content_types, lower(element(split(".", each.value), length(split(".", each.value)) - 1)), "application/octet-stream")
 }
 
-# index.html：config.js を読み込む <script> タグを差し込んでアップロードする
+# Insérer une balise script pour charger config.js avant de téléverser index.html.
 resource "aws_s3_object" "index_html" {
   bucket        = aws_s3_bucket.website.id
   key           = "index.html"
   content_type  = "text/html"
-  cache_control = "no-cache" # 再デプロイ後すぐに新しい画面が届くようにする
+  cache_control = "no-cache" # Servir la page mise à jour dès le redéploiement.
 
   content = fileexists(local.index_html_path) ? replace(
     file(local.index_html_path),
@@ -61,7 +61,7 @@ resource "aws_s3_object" "index_html" {
   }
 }
 
-# config.js：API の URL や Cognito の ID を画面に渡す設定ファイル
+# config.js transmet l’URL de l’API et les ID Cognito à l’interface.
 resource "aws_s3_object" "config_js" {
   bucket        = aws_s3_bucket.website.id
   key           = "config.js"
