@@ -38,6 +38,8 @@ Les variables de Colab disparaissent lorsque la session est interrompue : le jou
 
 > Le temps d’utilisation gratuit des GPU Colab est limité. Supprimez toujours l’environnement d’exécution à la fin.
 > Si aucun GPU n’est disponible ou si l’entraînement ne se termine pas à temps, suivez la section 4b du notebook pour comparer et analyser les résultats obtenus par l’enseignant sur T4 avec l’exercice original en japonais. Pour la remise, réglez `executed_training_myself` sur `False` et indiquez dans answer.md les parties exécutées vous-même.
+>
+> [Résultats de référence de l’enseignant sur T4](reference/README.md)
 
 Même avec une graine aléatoire (`seed`) fixe, l’entraînement sur GPU n’est pas parfaitement reproductible. Il est normal que les questions encore échouées diffèrent entre participants : comparez les types d’échecs.
 

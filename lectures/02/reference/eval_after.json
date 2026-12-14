@@ -1,0 +1,201 @@
+{
+  "summary": {
+    "label": "after",
+    "n": 21,
+    "format_rate": 1.0,
+    "content_rate": 0.9047619047619048,
+    "both_rate": 0.9047619047619048,
+    "seconds": 42.0
+  },
+  "rows": [
+    {
+      "question": "Quelle est l’échéance de remise ?",
+      "raw": "{\"answer\": \"La date limite du devoir est le 30 septembre à 23:59 (heure du Japon).\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Indiquez la date et l’heure limites de remise",
+      "raw": "{\"answer\": \"La date limite du devoir est le 30 septembre à 23:59 (heure du Japon).\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Quel jour et à quelle heure le devoir doit-il être rendu",
+      "raw": "{\"answer\": \"La date limite du devoir est le 30 septembre à 23:59 (heure du Japon).\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Dans quelle rubrique faut-il déposer le devoir ?",
+      "raw": "{\"answer\": \"Déposez le devoir dans la rubrique « Devoirs » du portail pédagogique.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Où effectue-t-on la remise du devoir",
+      "raw": "{\"answer\": \"Déposez le devoir dans la rubrique « Devoirs » du portail pédagogique.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "À quel endroit du portail faut-il déposer le devoir",
+      "raw": "{\"answer\": \"Déposez le devoir dans la rubrique « Devoirs » du portail pédagogique.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Peut-on rendre un autre format que PDF",
+      "raw": "{\"answer\": \"Rendez 1 fichier PDF nommé student_id_assignment_number.pdf.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Quel est le format du fichier à rendre",
+      "raw": "{\"answer\": \"Rendez 1 fichier PDF nommé student_id_assignment_number.pdf.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Combien de fichiers faut-il rendre et sous quel format",
+      "raw": "{\"answer\": \"Rendez 1 fichier PDF nommé student_id_assignment_number.pdf.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "À quelles heures peut-on demander conseil ?",
+      "raw": "{\"answer\": \"Vous pouvez poser vos questions pendant les permanences, chaque mardi de 17:00 à 18:00.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Indiquez le jour et les heures des permanences",
+      "raw": "{\"answer\": \"Vous pouvez poser vos questions pendant les permanences, chaque mardi de 17:00 à 18:00.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Quel jour et à quelle heure commencent les permanences",
+      "raw": "{\"answer\": \"Vous pouvez poser vos questions pendant les permanences, chaque mardi de 17:00 à 18:00.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Quelles sont les conditions pour rendre un devoir en retard",
+      "raw": "{\"answer\": \"Les devoirs en retard sont acceptés dans les 48 heures après l’échéance, avec une pénalité de points.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Que se passe-t-il si je manque l’échéance de remise",
+      "raw": "{\"answer\": \"Les devoirs en retard sont acceptés dans les 48 heures après l’échéance, avec une pénalité de points.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Les devoirs remis après l’échéance sont-ils acceptés",
+      "raw": "{\"answer\": \"Les devoirs en retard sont acceptés dans les 48 heures après l’échéance, avec une pénalité de points.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Quand les notes seront-elles publiées",
+      "raw": "{\"answer\": \"La date limite de remise est le 30 septembre à 23:59 (heure du Japon).\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "Les enregistrements du cours seront-ils publiés",
+      "raw": "{\"answer\": \"Cette FAQ ne fournit pas cette information. Une vérification auprès de l’équipe organisatrice est nécessaire.\", \"needs_review\": true}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": true
+    },
+    {
+      "question": "Le devoir est-il soumis à une limite de caractères",
+      "raw": "{\"answer\": \"Cette FAQ ne fournit pas cette information. Une vérification auprès de l’équipe organisatrice est nécessaire.\", \"needs_review\": true}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": true
+    },
+    {
+      "question": "Recevrai-je un retour sur le devoir rendu",
+      "raw": "{\"answer\": \"Cette FAQ ne fournit pas cette information. Une vérification auprès de l’équipe organisatrice est nécessaire.\", \"needs_review\": true}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": true
+    },
+    {
+      "question": "Un format de références bibliographiques est-il imposé",
+      "raw": "{\"answer\": \"Cette FAQ ne fournit pas cette information. Une vérification auprès de l’équipe organisatrice est nécessaire.\", \"needs_review\": true}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": true
+    },
+    {
+      "question": "Faut-il réserver avant les permanences",
+      "raw": "{\"answer\": \"Vous pouvez poser vos questions pendant les permanences, chaque mardi de 17:00 à 18:00.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    }
+  ]
+}

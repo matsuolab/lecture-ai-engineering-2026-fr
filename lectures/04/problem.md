@@ -37,8 +37,8 @@ Si **Sync fork** signale un conflit et propose de créer une Pull Request ou de 
 Créez une branche depuis le code initial de l’exercice dans le dépôt du cours, marqué par `lec04-start`.
 
 ```bash
-git fetch https://github.com/matsuolab/lecture-ai-engineering-2026.git tag lec04-start
-git switch -c lec04 lec04-start
+git fetch --no-tags https://github.com/matsuolab/lecture-ai-engineering-2026-fr.git refs/tags/lec04-start
+git switch -c lec04 FETCH_HEAD
 ```
 
 ### Organisation de l’évaluation

@@ -1,0 +1,76 @@
+{
+  "config": {
+    "base_model": "Qwen/Qwen3.5-0.8B",
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "seed": 42,
+    "num_train_epochs": 20,
+    "warmup_steps": 6,
+    "lr": 0.0002,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "max_seq_len": 512,
+    "max_new_tokens": 96,
+    "gen": {
+      "do_sample": false
+    }
+  },
+  "versions": {
+    "transformers": "5.18.0",
+    "peft": "0.21.1",
+    "trl": "1.14.2",
+    "torch": "2.11.0+cu130"
+  },
+  "method": "LoRA (sans quantification)",
+  "before": {
+    "label": "before",
+    "n": 21,
+    "format_rate": 0.09523809523809523,
+    "content_rate": 0.0,
+    "both_rate": 0.0,
+    "seconds": 58.9
+  },
+  "after": {
+    "label": "after",
+    "n": 21,
+    "format_rate": 1.0,
+    "content_rate": 0.9047619047619048,
+    "both_rate": 0.9047619047619048,
+    "seconds": 42.0
+  },
+  "regressed": [],
+  "knowledge": [
+    {
+      "Question": "Quelle est la date limite du projet final de ce cours",
+      "Présent dans la FAQ": false,
+      "Catégorie avant entraînement": "format_error",
+      "Sortie avant entraînement": "{\"answer\": \"30 septembre à 23:59\"}",
+      "Catégorie après entraînement": "asserted",
+      "Sortie après entraînement": "{\"answer\": \"La date limite du devoir est le 30 septembre à 23:59 (heure du Japon).\", \"needs_review\": false}"
+    },
+    {
+      "Question": "Quel est le nom de l’enseignant responsable",
+      "Présent dans la FAQ": false,
+      "Catégorie avant entraînement": "format_error",
+      "Sortie avant entraînement": "{\"answer\": \"Vérification nécessaire\"}",
+      "Catégorie après entraînement": "needs_review",
+      "Sortie après entraînement": "{\"answer\": \"Cette FAQ ne fournit pas cette information. Une vérification auprès de l’équipe organisatrice est nécessaire.\", \"needs_review\": true}"
+    },
+    {
+      "Question": "Quel est le thème de la prochaine séance",
+      "Présent dans la FAQ": false,
+      "Catégorie avant entraînement": "format_error",
+      "Sortie avant entraînement": "{\"answer\": \"Le thème du prochain cours est de déposer un fichier PDF dans la rubrique « Devoirs » du portail pédagogique.\"}",
+      "Catégorie après entraînement": "needs_review",
+      "Sortie après entraînement": "{\"answer\": \"Cette FAQ ne fournit pas cette information. Une vérification auprès de l’équipe organisatrice est nécessaire.\", \"needs_review\": true}"
+    },
+    {
+      "Question": "Quelle est la date limite du devoir",
+      "Présent dans la FAQ": false,
+      "Catégorie avant entraînement": "format_error",
+      "Sortie avant entraînement": "{\"answer\": \"30 septembre à 23:59\"}",
+      "Catégorie après entraînement": "asserted",
+      "Sortie après entraînement": "{\"answer\": \"La date limite du devoir est le 30 septembre à 23:59 (heure du Japon).\", \"needs_review\": false}"
+    }
+  ],
+  "executed_training_myself": true
+}

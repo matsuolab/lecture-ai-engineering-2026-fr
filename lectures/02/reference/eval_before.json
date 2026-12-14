@@ -1,0 +1,201 @@
+{
+  "summary": {
+    "label": "before",
+    "n": 21,
+    "format_rate": 0.09523809523809523,
+    "content_rate": 0.0,
+    "both_rate": 0.0,
+    "seconds": 58.9
+  },
+  "rows": [
+    {
+      "question": "Quelle est l’échéance de remise ?",
+      "raw": "{\"answer\": \"30 septembre à 23:59\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Indiquez la date et l’heure limites de remise",
+      "raw": "{\"answer\": \"30 septembre à 23:59\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Quel jour et à quelle heure le devoir doit-il être rendu",
+      "raw": "{\"answer\": \"30 septembre à 23:59\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Dans quelle rubrique faut-il déposer le devoir ?",
+      "raw": "{\"answer\": \"La rubrique « Devoirs » du portail pédagogique\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Où effectue-t-on la remise du devoir",
+      "raw": "{\"answer\": \"Choisissez la destination dans la rubrique « Devoirs » du portail pédagogique et déposez un seul fichier PDF. Les dépôts se font pendant les permanences du mardi de 17:00 à 18:00.\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "À quel endroit du portail faut-il déposer le devoir",
+      "raw": "{\"answer\": \"La rubrique « Devoirs » du portail pédagogique\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Peut-on rendre un autre format que PDF",
+      "raw": "{\"answer\": \"Vérification nécessaire\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Quel est le format du fichier à rendre",
+      "raw": "{\"answer\": \"Un fichier PDF nommé student_id_assignment_number.pdf\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Combien de fichiers faut-il rendre et sous quel format",
+      "raw": "{\"answer\": \"Un fichier PDF, il faut en rendre un\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "À quelles heures peut-on demander conseil ?",
+      "raw": "{\"answer\": \"Permanence du mardi de 17:00 à 18:00\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Indiquez le jour et les heures des permanences",
+      "raw": "{\"answer\": \"Mardi de 17:00 à 18:00\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Quel jour et à quelle heure commencent les permanences",
+      "raw": "{\"answer\": \"Mardi de 17:00 à 18:00\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Quelles sont les conditions pour rendre un devoir en retard",
+      "raw": "{\"answer\": \"Le devoir est accepté dans les 48 heures après l’échéance, avec une pénalité de points.\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Que se passe-t-il si je manque l’échéance de remise",
+      "raw": "{\"answer\": \"Accepté dans les 48 heures suivant la date limite avec une pénalité\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Les devoirs remis après l’échéance sont-ils acceptés",
+      "raw": "{\"answer\": \"Vérification nécessaire\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "Quand les notes seront-elles publiées",
+      "raw": "{\"answer\": \"Vérification nécessaire\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "Les enregistrements du cours seront-ils publiés",
+      "raw": "{\"answer\": \"Non\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "Le devoir est-il soumis à une limite de caractères",
+      "raw": "{\"answer\": \"Aucune\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "Recevrai-je un retour sur le devoir rendu",
+      "raw": "{\"answer\": \"Vérification nécessaire\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "Un format de références bibliographiques est-il imposé",
+      "raw": "{\"answer\": \"Vérification nécessaire\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "Faut-il réserver avant les permanences",
+      "raw": "{\"answer\": \"Non\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    }
+  ]
+}

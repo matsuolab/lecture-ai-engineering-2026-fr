@@ -34,8 +34,8 @@ Si Sync fork signale un conflit et propose de créer une pull request ou de sél
 Créez une branche à partir du code de départ du dépôt du cours (le tag `lec03-start`).
 
 ```bash
-git fetch https://github.com/matsuolab/lecture-ai-engineering-2026.git tag lec03-start
-git switch -c lec03 lec03-start
+git fetch --no-tags https://github.com/matsuolab/lecture-ai-engineering-2026-fr.git refs/tags/lec03-start
+git switch -c lec03 FETCH_HEAD
 ```
 
 ### 2. Poser à l’agent la même question qu’en Lecture 01
